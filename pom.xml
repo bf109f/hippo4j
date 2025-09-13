@@ -46,7 +46,7 @@
     <properties>
         <revision>1.5.0</revision>
         <!-- Tool -->
-        <dozer.version>6.5.0</dozer.version>
+        <dozer.version>7.0.0</dozer.version>
         <caffeine.version>2.9.3</caffeine.version>
         <hibernate-validator.version>6.1.5.Final</hibernate-validator.version>
         <jjwt.version>0.9.0</jjwt.version>

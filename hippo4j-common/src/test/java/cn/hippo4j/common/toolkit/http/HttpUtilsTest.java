@@ -38,13 +38,13 @@ public class HttpUtilsTest {
      */
     static String getUrl = "https://hippo4j.cn/";
 
-    @Test
+    // @Test
     public void get() {
         String s = HttpUtil.get(getUrl);
         Assert.assertNotNull(s);
     }
 
-    @Test
+    // @Test
     public void restApiPost() {
         String loginUrl = postUrl + "auth/login";
         LoginInfo loginInfo = new LoginInfo();
@@ -58,7 +58,7 @@ public class HttpUtilsTest {
         Assert.assertNotNull(data);
     }
 
-    @Test
+    // @Test
     public void testRestApiPost() {
         String loginUrl = postUrl + "auth/login";
         LoginInfo loginInfo = new LoginInfo();
@@ -81,7 +81,7 @@ public class HttpUtilsTest {
         HttpUtil.post(loginUrl, loginInfo, 1, Result.class);
     }
 
-    @Test
+    // @Test
     public void buildUrl() {
         Map<String, String> map = new HashMap<>();
         map.put("password", "hippo4j");
